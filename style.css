@@ -1,0 +1,138 @@
+:root {
+    --primary-color: #007bff;
+    --background-color: #f4f6f8; 
+    --card-color: #ffffff;
+    --text-color: #333;
+    --shadow-light: 0 15px 40px rgba(0, 0, 0, 0.15);
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: var(--background-color);
+    font-family: 'Poppins', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.player-container {
+    background: var(--card-color);
+    width: 95%;
+    max-width: 600px;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: var(--shadow-light);
+    text-align: center;
+}
+
+/* Media display */
+.media-container {
+    width: 100%;
+    height: 350px;
+    margin: 0 auto 20px;
+    border-radius: 10px;
+    overflow: hidden;
+    background-color: #333;
+    position: relative;
+}
+
+#media-element {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: none;
+}
+
+#audio-placeholder {
+    width: 100%;
+    height: 100%;
+    background: #2c3e50;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-size: 2rem;
+    opacity: 0.9;
+}
+
+.hide-placeholder { display: none !important; }
+.show-media { display: block !important; }
+
+.song-details {
+    margin-bottom: 20px;
+    width: 100%;
+    overflow: hidden;
+    white-space: nowrap;
+}
+
+#title {
+    color: var(--text-color);
+    font-size: 1.6rem;
+    font-weight: 700;
+    text-overflow: ellipsis;
+}
+
+/* Progress Bar */
+.progress-container {
+    background: #e0e0e0;
+    border-radius: 10px;
+    cursor: pointer;
+    height: 8px;
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+.progress {
+    background: var(--primary-color);
+    border-radius: 10px;
+    height: 100%;
+    width: 0%;
+}
+
+.duration-wrapper {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.8rem;
+    color: #666;
+}
+
+/* Controls */
+.controls {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.main-button {
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: var(--text-color);
+    transition: color 0.3s;
+}
+
+.play {
+    font-size: 2.5rem;
+    color: var(--primary-color);
+    padding: 15px 25px;
+    border: 2px solid var(--primary-color);
+    border-radius: 50%;
+    margin: 0 15px;
+}
+
+/* Volume */
+.volume-control {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    color: #888;
+}
